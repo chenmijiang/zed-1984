@@ -1,3 +1,5 @@
+
+
 # 1984 Theme for Zed IDE
 
 > A Zed theme extension based on juanmnl's VSCode theme [1984 Cyberpunk Color Theme](https://github.com/juanmnl/vs-1984). Special thanks to [juanmnl](https://github.com/juanmnl).
@@ -7,6 +9,8 @@ As a big fan of the Cyberpunk theme, I've adapted juanmnl's 1984 theme for Zed's
 For more details, please refer to [juanmnl's 1984 project repository](https://github.com/juanmnl/vs-1984).
 
 > Here is the [zed editor config file](https://gist.github.com/chenmijiang/6cbf024be4143dd2c06b71dba12b59a7) that I often use, you can copy it to initialize.
+
+You can find it in Zed's extension catalog as `1984 Theme`.
 
 ### Cyberpunk
 
